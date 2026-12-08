@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Max Beliard | Theoretical Physics</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --background: #f8f9fc;
+            --navy: #172d46;
+            --text: #34485d;
+            --muted: #62788e;
+            --accent: #376d9f;
+            --border: #dce2ea;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--background);
+            color: var(--text);
+            font-family: 'Inter', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: auto;
+            padding: 30px 35px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        nav a {
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--navy);
+        }
+
+        header {
+            padding: 65px 0 25px;
+        }
+
+        .eyebrow {
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: clamp(42px, 8vw, 72px);
+            color: var(--navy);
+            margin: 8px 0;
+            line-height: 1.2;
+        }
+
+        .subtitle {
+            color: var(--muted);
+            font-size: 17px;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', Georgia, serif;
+            color: var(--navy);
+            font-size: 30px;
+            margin-bottom: 25px;
+        }
+
+        section {
+            padding: 25px 0;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .paper {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 18px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .paper:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(23,45,70,0.07);
+        }
+
+        .paper-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--muted);
+        }
+
+        .paper h3 {
+            font-size: 19px;
+            color: var(--navy);
+            line-height: 1.5;
+            margin: 12px 0;
+        }
+
+        .paper p {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .paper a {
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 11px 22px;
+            background: var(--navy);
+            color: white;
+            border-radius: 5px;
+            margin: 5px 10px 5px 0;
+            font-size: 14px;
+            transition: opacity 0.2s;
+        }
+
+        .button:hover {
+            opacity: 0.8;
+            text-decoration: none;
+        }
+
+        .button-outline {
+            color: var(--navy);
+            border: 1px solid var(--navy);
+            background: transparent;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid var(--border);
+        }
+
+        footer {
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            text-align: center;
+            padding: 25px 0;
+            margin-top: 40px;
+            font-size: 12px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+
+            nav a {
+                margin-left: 10px;
+                font-size: 12px;
+            }
+
+            header {
+                padding-top: 40px;
+            }
+
+            .paper {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <nav>
+        <div class="logo">MB.</div>
+
+        <div>
+            <a href="#research">Research</a>
+            <a href="CV.pdf" target="_blank">CV</a>
+            <a href="mailto:maximilienbeliard@hotmail.com">Contact</a>
+        </div>
+    </nav>
+
+    <header>
+        <div class="eyebrow">Theoretical Physics</div>
+
+        <h1>Max Beliard</h1>
+
+        <div class="subtitle">
+            Quantum Gravity · Scattering Amplitudes
+        </div>
+    </header>
+
+    <section id="about">
+
+        <p>
+            I am currently a research intern at the
+            <a href="https://www.oist.jp/">
+                Okinawa Institute of Science and Technology (OIST)
+            </a>,
+            having completed an MSc in Quantum Fields and
+            Fundamental Forces at
+            <a href="https://www.imperial.ac.uk/">
+                Imperial College London
+            </a>.
+        </p>
+
+        <p>
+            My research interests lie broadly in quantum gravity,
+            with a particular focus on scattering amplitudes,
+            celestial holography, asymptotic symmetries
+            and positive geometries.
+        </p>
+
+    </section>
+
+    <hr>
+
+    <section id="research">
+
+        <h2>Selected written work</h2>
+
+        <article class="paper">
+
+            <div class="paper-label">
+                2026 / MSc Dissertation
+            </div>
+
+            <h3>
+                The <i>w</i><sub>1+∞</sub> algebra from celestial
+                gravitons and its canonical realisation
+                at null infinity
+            </h3>
+
+            <p>
+                Imperial College London<br>
+                Supervisor: Professor Andrew Tolley
+            </p>
+
+            <a href="masters_thesis.pdf" target="_blank">
+                Read dissertation (PDF) ↗
+            </a>
+
+        </article>
+
+        <article class="paper">
+
+            <div class="paper-label">
+                2025 / BSc Thesis
+            </div>
+
+            <h3>
+                Robustness of entangling gates in
+                trapped-ion quantum computing
+            </h3>
+
+            <p>Imperial College London</p>
+
+            <a href="bachelor_thesis.pdf" target="_blank">
+                Read thesis (PDF) ↗
+            </a>
+
+        </article>
+
+    </section>
+
+    <section id="contact">
+
+        <a class="button" href="CV.pdf" target="_blank">
+            Curriculum Vitae ↗
+        </a>
+
+        <a class="button button-outline"
+           href="mailto:maximilienbeliard@hotmail.com">
+            Contact me
+        </a>
+
+    </section>
+
+    <footer>
+        © Max Beliard · Theoretical Physics
+    </footer>
+
+</div>
+
+</body>
+</html>
