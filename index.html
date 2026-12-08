@@ -7,6 +7,23 @@
     <title>Max Beliard</title>
 
     <style>
+
+        .portrait {
+            float: right;
+            width: 150px;
+            height: 185px;
+            object-fit: cover;
+            border-radius: 3px;
+            margin: 10px 0 20px 30px;
+        }
+
+        @media (max-width: 500px) {
+            .portrait {
+                width: 100px;
+                height: 125px;
+                margin-left: 15px;
+            }
+        }
         body {
             background: #faf7ef;
             color: #3d4034;
@@ -65,7 +82,7 @@
 </head>
 
 <body>
-
+    <img src="profile.png" alt="Max Beliard" class="portrait">
     <h1>Max Beliard</h1>
     <p class="subtitle">Theoretical physics</p>
 
